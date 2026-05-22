@@ -42,7 +42,10 @@ def fetch_web_content(url):
 if "vector" not in st.session_state:
     st.session_state.embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 
-    # Load multiple PDFs
+    # Automatically find the exact folder where app.py lives
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+
+    # Load multiple PDFs using absolute paths
     pdf_paths = [
         os.path.join(current_dir, "Depression__The_Importance_Of_Mental_Health_Awareness.pdf"),
         os.path.join(current_dir, "how to stay happy.pdf"),

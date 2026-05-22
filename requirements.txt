@@ -9,7 +9,7 @@ chromadb
 faiss-cpu
 groq
 cassio
-sentence_transformers
+sentence-transformers
 wikipedia
 arxiv
 langchain
@@ -20,5 +20,5 @@ langchain-classic
 langchain-text-splitters
 langchainhub
 langserve
-langchain_openai
-langchain-huggingfacetorchvision
+langchain-huggingface
+torchvision
