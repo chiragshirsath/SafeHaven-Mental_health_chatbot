@@ -44,10 +44,10 @@ if "vector" not in st.session_state:
 
     # Load multiple PDFs
     pdf_paths = [
-        "Depression__The_Importance_Of_Mental_Health_Awareness.pdf",
-        "how to stay happy.pdf",
-        "overthinking.pdf",
-        "Mindfulness_for_Accepting_Depression_&_Anxiety_Symptoms.pdf"
+        os.path.join(current_dir, "Depression__The_Importance_Of_Mental_Health_Awareness.pdf"),
+        os.path.join(current_dir, "how to stay happy.pdf"),
+        os.path.join(current_dir, "overthinking.pdf"),
+        os.path.join(current_dir, "Mindfulness_for_Accepting_Depression_&_Anxiety_Symptoms.pdf")
     ]
     st.session_state.docs = []
 

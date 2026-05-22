@@ -21,4 +21,4 @@ langchain-text-splitters
 langchainhub
 langserve
 langchain_openai
-langchain-huggingface
+langchain-huggingfacetorchvision
