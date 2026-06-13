@@ -18,7 +18,10 @@ from langchain_classic.chains import create_retrieval_chain
 from langchain_community.vectorstores import FAISS
 from langchain_core.documents import Document
 
-load_dotenv()
+# Load .env from project root
+from dotenv import find_dotenv
+_env_path = find_dotenv(usecwd=True) or find_dotenv()
+load_dotenv(_env_path)
 
 # ──────────────────────────────────────────────
 # Page Configuration
